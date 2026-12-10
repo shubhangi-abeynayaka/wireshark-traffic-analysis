@@ -1,4 +1,4 @@
-# Case 02: Kongtuke ClickFix Infection (Network Traffic Analysis)
+# Case 02: Kongtuke ClickFix Infection
 
 In this case I investigated a packet capture (`.pcap`) from a Windows computer in an Active Directory domain that was infected through a **Kongtuke ClickFix** campaign. Working like an associate SOC analyst, I started with the known internal network layout, identified the infected computer and employee, and then inspected encrypted HTTPS handshakes to list the malicious domains involved.
 
