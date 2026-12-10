@@ -9,6 +9,7 @@ A growing collection of packet-capture investigations. In each case I start from
 | # | Case | Date | Key Skills & Protocols | Report Link |
 | :-: | :--- | :-: | :--- | :-: |
 | **01** | NetSupport RAT Infection | Nov 2026 | Traffic Pivoting, Unencrypted HTTP over 443, C2 Beacon Analysis, Kerberos / NBNS / SAMR Extraction, MITRE ATT&CK | [Read Case 01 Report](case-01-netsupport-rat/README.md) |
+| **02** | Kongtuke ClickFix Infection | Dec 2026 | TLS SNI Inspection, Encrypted HTTPS Pivoting, ClickFix Chain, AD Attribution (`Kerberos` / `SAMR`), MITRE ATT&CK | [Read Case 02 Report](case-02-kongtuke-clickfix/README.md) |
 
 ---
 
